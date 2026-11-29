@@ -5,6 +5,7 @@ A curated list of tensor decomposition resources for *model compression*.
 ### Transformer, LLM & more
 | Title                                                        | Venue      | Year |
 | ------------------------------------------------------------ | ---------- | ---- |
+| [Constrained Factorization with Diagonal Scaling: Rank-Revealing Training and Pruning](https://openreview.net/forum?id=S4MNR0ZcxB#discussion) | NeurIPS | 2026 |
 | [When Calibration Data Become Training Data: Specialization and Self-Generated Text in Learned Low-Rank Compression of Large Language Models](https://www.mdpi.com/2227-9709/13/11/201) [![GitHub Repo stars](https://img.shields.io/github/stars/calibrank/calibrank)](https://github.com/calibrank/calibrank)| Informatics | 2026 |
 | [LSVD: Loss-Aware Low-Rank Approximation for Efficient Low-Precision Vision-Language Models](https://arxiv.org/html/2606.00573v2) | NeurIPS | 2026 |
 | [Understanding Calibration and Truncation Error Propagation in Training-Free Low-Rank Compression for LLMs](https://arxiv.org/abs/2608.08506v1) | COLM | 2026 |
