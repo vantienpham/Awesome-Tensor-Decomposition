@@ -98,6 +98,7 @@ A curated list of tensor decomposition resources for *model compression*.
 ### CNN
 | Title                                                        | Venue      | Year |
 | ------------------------------------------------------------ | ---------- | ---- |
+| [BALF: Budgeted Activation-Aware Low-Rank Factorization for Fine-Tuning-Free Model Compression](https://openreview.net/forum?id=zvewqh2j7F) [![GitHub Repo stars](https://img.shields.io/github/stars/davidgonmar/BALF)](https://github.com/davidgonmar/BALF)| TMLR | 2026 |
 | [VALOR: Vector-Aware Low-Rank Restructuring of Neural Networks for RISC-V Inference](https://zhihaoxu1325.github.io/docs/VALOR_NeurIPS_2026.pdf) | NeurIPS | 2026 |
 | [Basis Sharing and Coefficient Pruning for Efficient Neural Network Compression](https://doi.org/10.1016/j.neunet.2026.109630) | Neural Networks | 2026 |
 | [A Novel Approach to Lossless Convolutional Neural Network Compression via Progressive Knowledge Distillation-Incorporated Low-Rank Compression](https://doi.org/10.1016/j.neunet.2026.109631) | Neural Networks | 2026 |
